@@ -1,11 +1,11 @@
-# MacMock
+# Mac Mock
 
 Gary McEneaney's mockup skill for Claude and other agents. Turns a brief or photo into product mockups and delivers a layered Photoshop PSD with editable Smart Objects, a `.mckp` project and/or a final PNG. Image generation runs through Magnific with Nano Banana 3 by default; compositing and export run locally.
 
 ## Install
 
 ```sh
-npx skills add YOUR-USERNAME/MacMock --skill macmock
+npx skills add YOUR-USERNAME/Mac-Mock --skill macmock
 ```
 
 Add `-g` to install globally. Needs Node.js 22.20+ and Chrome/Chromium for local export.
