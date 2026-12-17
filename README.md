@@ -5,7 +5,7 @@ Gary McEneaney's mockup skill for Claude and other agents. Turns a brief or phot
 ## Install
 
 ```sh
-npx skills add YOUR-USERNAME/Mac-Mock --skill macmock
+npx skills add GaryMacJug/Mac-Mock --skill macmock
 ```
 
 Add `-g` to install globally. Needs Node.js 22.20+ and Chrome/Chromium for local export.
